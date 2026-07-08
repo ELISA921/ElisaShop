@@ -1,0 +1,134 @@
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#f7f7f7;
+}
+
+header{
+background:#0d5b38;
+color:white;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h1{
+margin:0;
+}
+
+nav a{
+color:white;
+tSext-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+.hero{
+text-align:center;
+padding:40px;
+}
+
+.hero img{
+width:350px;
+max-width:100%;
+height:auto;
+border-radius:15px;
+display:block;
+margin:20px auto;
+}
+
+
+
+.hero h2{
+color:#3549a0;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+background:#d4af37;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:8px;
+}
+
+.btn:hover{
+background:#0d5b38;
+}.catalogue{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+padding:40px;
+}
+
+.produit{
+width:300px;
+background:white;
+border-radius:15px;
+padding:20px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+.produit img{
+width:100%;
+border-radius:10px;
+}
+
+.produit h3{
+color:#0d5b38;
+}
+
+.produit p{
+font-size:20px;
+font-weight:bold;
+color:#d4af37;
+}.contact{
+max-width:700px;
+margin:50px auto;
+padding:20px;
+}
+
+.contact h2{
+text-align:center;
+color:#0d5b38;
+}
+
+.contact p{
+font-size:18px;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:8px;
+box-sizing:border-box;
+}
+
+.contact button{
+background:#0d5b38;
+color:white;
+padding:12px 30px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-size:16px;
+}
+
+.contact button:hover{
+background:#d4af37;
+}
+
+footer{
+margin-top:40px;
+background:#0d5b38;
+color:white;
+text-align:center;
+padding:15px;
+}
